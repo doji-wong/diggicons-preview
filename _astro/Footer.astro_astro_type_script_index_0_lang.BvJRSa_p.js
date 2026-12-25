@@ -1,0 +1,1 @@
+import{t as e}from"./signs.C_wlanIV.js";e(document.querySelector(`[data-footer]`),`/diggicons-preview/_astro/alive-footer.DPv91AKi.json`);

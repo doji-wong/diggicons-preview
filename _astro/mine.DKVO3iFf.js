@@ -1,0 +1,1 @@
+import{j as e,k as t}from"./sound.BC6z3yVE.js";var n=document.querySelectorAll(`[data-open-here]`);t(()=>{let t=e().map(e=>e.charAt(0).toUpperCase()+e.slice(1)),r=t.pop()??``,i=document.documentElement.hasAttribute(`data-license-all`)?`Every pack is`:t.length?`${t.join(`, `)} and ${r} are`:`${r} is`;for(let e of n)e.textContent=`${i} open in this browser.`});

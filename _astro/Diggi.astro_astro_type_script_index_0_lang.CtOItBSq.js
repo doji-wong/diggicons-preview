@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/diggi.N4VydW7r.js","_astro/diggi-idle.BQJaiCKr.js","_astro/spring.DHqfzh8p.js"])))=>i.map(i=>d[i]);
+import{n as e}from"./diggi-idle.BQJaiCKr.js";import{t}from"./preload-helper.DujfdzVc.js";var n=()=>t(()=>import(`./diggi.N4VydW7r.js`),__vite__mapDeps([0,1,2]));for(let t of document.querySelectorAll(`.diggi`))e(t),t.addEventListener(`pointerenter`,()=>n().catch(()=>{}),{once:!0}),t.addEventListener(`click`,()=>n().then(({roar:e})=>e(t),()=>{}));

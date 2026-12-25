@@ -1,0 +1,120 @@
+# Diggicons
+
+> 14,280 icons, each with a sound and a motion. 120 icons are free as SVG in seven styles, without an account. A license key opens all of them, also as components for React, Vue and Svelte or as code for React Native, SwiftUI, Jetpack Compose and Flutter, and with their sounds.
+
+Diggicons has 2,040 different icons, each drawn in seven styles (outline, solid, duotone, tonal, glass, dots and alive), which makes 14,280. The first six styles of an icon share one sound. In alive the parts of the icon move, and the sound follows them. It comes as an SVG file from the website, which moves when the pointer is on it. The command line, the components and the MCP server don’t have it.
+
+The shop opens soon. Until then there are no license keys, and no package called diggicons on npm, so don’t run the commands below yet. The free icons are in the [library](https://doji-wong.github.io/diggicons-preview/icons) already.
+
+## Free, without a key
+
+- These 120 icons as SVG, in all seven styles, also for commercial projects: alarm, anchor, apple, arrow-down, arrow-left, arrow-up, bag, basketball, battery-full, bell, book, bot, box, brain, broom, cake, calculator, calendar, camera, car, card, cart-large, case, cat, chart, chat-round-dots, check-circle, clipboard-list, clock-circle, cloud, code, compass, confetti, cpu, cup-hot, cup-star, cursor, database, delivery, document-text, donut, dumbbell, feather, fingerprint, fire, flag, folder, football, gallery, gamepad, ghost, gift, global, graph-up, hand-shake, headphones-round, heart, heart-pulse, home, hourglass, ice-cream-cone, inbox, key, laptop, layers, leaf, letter, lightbulb, like, list, lock-keyhole, magic-wand, map, map-point, medal-star, megaphone, menu-dots, microphone, monitor, moon, music-note, paint-roller, palette, paperclip, password, pause, paw, phone, pie-chart, pin, pizza, plane, planet, play, puzzle, rocket, ruler-pen, scissors, scooter, shield-check, smartphone, smile-circle, sofa, sparkles, star, stethoscope, suitcase, sun, tag, target, tuning, umbrella, upload, users-group-rounded, videocamera, vinyl, wallet, waterdrop, wi-fi, wrench.
+- Adding them to a project: `npx diggicons add heart --style solid`. People can also copy them in the [library](https://doji-wong.github.io/diggicons-preview/icons).
+- Finding names among all icons: `npx diggicons search cart`. It says which icons are free, and `npx diggicons list --free` lists only those.
+- 28 brand logos in one solid style, on the [logos page](https://doji-wong.github.io/diggicons-preview/logos) and in the library. They are trademarks of their owners, whose rules are linked there. A file has an address such as https://doji-wong.github.io/diggicons-preview/logos/github.svg, with the name from that page. The command line and the MCP server don’t have them.
+- The drawings are adapted from an open set under CC BY 4.0. Its license asks for one line of credit per product, which is ready to copy on the [credits page](https://doji-wong.github.io/diggicons-preview/credits). Keep the comment with that line in the files the tools write.
+
+## With a license key
+
+- All 14,280 icons, with the same commands or, in alive, from the library.
+- The MCP server, with which a coding agent finds icons and adds them by itself.
+- Components for React, Vue and Svelte, code for React Native, SwiftUI, Jetpack Compose and Flutter, and npm packages: `@diggicons/react`, `@diggicons/icons` and one for each sound pack, such as `@diggicons/felt`.
+- The sound and the motion of every icon, and sounds as WAV files, in the packs the key opens: drip (cool and wet), felt (soft and warm), timber (dry and woody), chime (clear and bright), latch (crisp and mechanical), tape (hazy and warm), arcade (square and playful), kalimba (warm and gentle), paper (light and rustling), neon (smooth and glowing).
+- [Own icons](https://doji-wong.github.io/diggicons-preview/convert). The person drops an SVG, a PNG, a JPEG or a photo of a sketch there and gets it back in up to six styles, with a motion and one soft note made from its shape. This happens in their browser, so the file stays on their device. The command line and the MCP server can’t do it.
+
+Without a key, commands and tools that need one write nothing. They answer with a message for the person.
+
+## Prices
+
+- Full set: $49, paid once. All icons and all ten sound packs, with new packs and updates for at least two years. Year end offer: $25 for the first 35 until December 31, 2026.
+- One pack: $14, paid once. All icons and one sound pack, with updates for at least two years.
+
+The person buys at https://doji-wong.github.io/diggicons-preview/pricing. The key is shown right after the payment and stays in the person’s orders at Whop, which handles the payment. They save it by running `npx diggicons login` themselves, which asks for the key, so it stays out of the chat. After that, the command line and the MCP server find it on their own:
+
+```sh
+npx diggicons add cart-large user --style duotone
+npx diggicons add bell --pack felt
+```
+
+With `--pack`, the command looks at the project. If it uses React, Vue or Svelte, the icon comes as a component with its sound. In an app with React Native, SwiftUI, Jetpack Compose and Flutter, it comes as code for that and a WAV file, otherwise as an SVG and a WAV file. `--as react`, `vue`, `svelte`, `react-native`, `swiftui`, `compose`, `flutter` or `wav` asks for one of them. `--tone 40,-20` shapes the sound: the first number goes from warm (-100) to bright (100), the second from ringing (-100) to short and dry (100).
+
+## For coding agents
+
+- The MCP server needs a license key. It starts with `npx -y diggicons mcp`. Without a key, use the command line, which adds the free icons. See [how to connect it](https://doji-wong.github.io/diggicons-preview/docs/mcp). For people who are new to MCP there is a [guide](https://doji-wong.github.io/diggicons-preview/guides/mcp).
+- An icon with a sound plays when the button around it is clicked. Give sounds to a few actions that matter, and offer a way to turn them off.
+
+## Browse
+
+These pages are for people with a browser. Agents use `npx diggicons search`.
+
+- [All icons by name](https://doji-wong.github.io/diggicons-preview/icons/all)
+- [Arrows & navigation](https://doji-wong.github.io/diggicons-preview/icons/all/arrows-navigation)
+- [Art & design](https://doji-wong.github.io/diggicons-preview/icons/all/art-design)
+- [Commerce](https://doji-wong.github.io/diggicons-preview/icons/all/commerce)
+- [Communication](https://doji-wong.github.io/diggicons-preview/icons/all/communication)
+- [Data & charts](https://doji-wong.github.io/diggicons-preview/icons/all/data-charts)
+- [Files & office](https://doji-wong.github.io/diggicons-preview/icons/all/files-office)
+- [Food & drink](https://doji-wong.github.io/diggicons-preview/icons/all/food-drink)
+- [Home & objects](https://doji-wong.github.io/diggicons-preview/icons/all/home-objects)
+- [Interface](https://doji-wong.github.io/diggicons-preview/icons/all/interface)
+- [Media](https://doji-wong.github.io/diggicons-preview/icons/all/media)
+- [Nature](https://doji-wong.github.io/diggicons-preview/icons/all/nature)
+- [People & health](https://doji-wong.github.io/diggicons-preview/icons/all/people-health)
+- [Security](https://doji-wong.github.io/diggicons-preview/icons/all/security)
+- [Sports & games](https://doji-wong.github.io/diggicons-preview/icons/all/sports-games)
+- [Technology](https://doji-wong.github.io/diggicons-preview/icons/all/technology)
+- [Time & status](https://doji-wong.github.io/diggicons-preview/icons/all/time-status)
+- [Travel](https://doji-wong.github.io/diggicons-preview/icons/all/travel)
+
+## Begin
+
+- [Overview](https://doji-wong.github.io/diggicons-preview/docs)
+- [Your license key](https://doji-wong.github.io/diggicons-preview/docs/license-key)
+- [Help](https://doji-wong.github.io/diggicons-preview/docs/help)
+
+## Icons
+
+- [SVG](https://doji-wong.github.io/diggicons-preview/docs/svg)
+- [Styles](https://doji-wong.github.io/diggicons-preview/docs/styles)
+- [Size and color](https://doji-wong.github.io/diggicons-preview/docs/color)
+- [Tailwind CSS](https://doji-wong.github.io/diggicons-preview/docs/tailwind)
+- [Design tools](https://doji-wong.github.io/diggicons-preview/docs/design-tools)
+- [Library](https://doji-wong.github.io/diggicons-preview/icons)
+- [Your own icon](https://doji-wong.github.io/diggicons-preview/convert)
+
+## Build with, with a license key
+
+- [React and Next.js](https://doji-wong.github.io/diggicons-preview/docs/react)
+- [Vue](https://doji-wong.github.io/diggicons-preview/docs/vue)
+- [Svelte](https://doji-wong.github.io/diggicons-preview/docs/svelte)
+- [Astro](https://doji-wong.github.io/diggicons-preview/docs/astro)
+- [JavaScript](https://doji-wong.github.io/diggicons-preview/docs/javascript)
+- [React Native](https://doji-wong.github.io/diggicons-preview/docs/react-native)
+- [SwiftUI](https://doji-wong.github.io/diggicons-preview/docs/swiftui)
+- [Jetpack Compose](https://doji-wong.github.io/diggicons-preview/docs/jetpack-compose)
+- [Flutter](https://doji-wong.github.io/diggicons-preview/docs/flutter)
+- [npm packages](https://doji-wong.github.io/diggicons-preview/docs/packs)
+
+## Sound, with a license key
+
+- [Play and mute](https://doji-wong.github.io/diggicons-preview/docs/sound)
+- [Accessibility](https://doji-wong.github.io/diggicons-preview/docs/accessibility)
+
+## Tools
+
+- [Command line](https://doji-wong.github.io/diggicons-preview/docs/cli)
+- [MCP server](https://doji-wong.github.io/diggicons-preview/docs/mcp)
+
+## About
+
+- [Compared](https://doji-wong.github.io/diggicons-preview/docs/compared)
+- [Performance](https://doji-wong.github.io/diggicons-preview/docs/performance)
+- [License](https://doji-wong.github.io/diggicons-preview/license)
+- [Privacy](https://doji-wong.github.io/diggicons-preview/privacy)
+
+## Buying
+
+- [Pricing](https://doji-wong.github.io/diggicons-preview/pricing)
+- [License](https://doji-wong.github.io/diggicons-preview/license)
+- [Credits](https://doji-wong.github.io/diggicons-preview/credits)
+- [Terms](https://doji-wong.github.io/diggicons-preview/terms)

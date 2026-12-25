@@ -1,0 +1,1 @@
+import{t as e}from"./note.Biqa2MSJ.js";document.querySelectorAll(`[data-note]`).forEach(e);

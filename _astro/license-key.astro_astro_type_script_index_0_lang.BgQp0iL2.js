@@ -1,0 +1,1 @@
+import{D as e}from"./sound.BC6z3yVE.js";import"./mine.DKVO3iFf.js";import{a as t}from"./pro.D-zP2mDb.js";document.querySelector(`[data-forget]`)?.addEventListener(`click`,()=>{e(),t(`The key is gone from this browser`)});

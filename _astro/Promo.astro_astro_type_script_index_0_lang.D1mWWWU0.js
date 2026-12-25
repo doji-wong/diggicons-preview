@@ -1,0 +1,1 @@
+import{t as e}from"./keep.DYTBbw1y.js";var t=document.querySelector(`[data-promo-close]`);t?.addEventListener(`click`,()=>{e.set(`promo-closed`,t.dataset.promoClose),document.documentElement.dataset.promoClosed=``});

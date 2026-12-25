@@ -1,0 +1,1 @@
+var e=`/diggicons-preview/_astro/alive-hero.DOsP67vT.json`;export{e as t};

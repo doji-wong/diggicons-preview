@@ -1,0 +1,1 @@
+function e(e,t,n,r,{pull:i,loss:a}){let o=e-n,s=Math.exp(-a*i*r),c=t+a*i*o,l=i*Math.sqrt(1-a**2),[u,d]=l?[Math.sin(l*r)/l,Math.cos(l*r)]:[r,1];return[n+(o*d+c*u)*s,(t*d-(o*l**2+a*i*c)*u)*s]}export{e as t};

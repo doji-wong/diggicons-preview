@@ -1,0 +1,1 @@
+var e=[],t;function n(){clearTimeout(t),t=void 0,e.length&&fetch(`/diggicons-preview/api/v1/count`,{method:`POST`,body:e.splice(0,200).join(` `),keepalive:!0}).catch(()=>{})}var r=[],i=(e,t)=>void r.push([e,t]);function a(e){}addEventListener(`pagehide`,n),document.addEventListener(`visibilitychange`,()=>document.hidden&&n());export{i as n,a as t};

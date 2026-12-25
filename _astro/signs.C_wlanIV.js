@@ -1,0 +1,1 @@
+import{c as e,o as t}from"./alive.C-g5HGux.js";function n(n,r){if(!n)return;let i=new IntersectionObserver(e=>{e.at(-1).isIntersecting&&(i.disconnect(),t(r).catch(()=>{}))},{rootMargin:`400px`});i.observe(n);for(let t of n.querySelectorAll(`[data-stirs]`))t.addEventListener(`pointerenter`,({pointerType:n})=>n===`mouse`&&e(t.querySelector(`[data-icon]`)))}export{n as t};

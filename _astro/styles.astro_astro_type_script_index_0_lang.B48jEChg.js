@@ -1,0 +1,1 @@
+import{o as e}from"./alive.C-g5HGux.js";import{t}from"./alive-hero.BI86ZCQ6.js";e(t).catch(()=>{});

@@ -1,0 +1,1 @@
+import{n as e}from"./tagline.DElmGnHi.js";var t=document.querySelector(`[data-line]`);t&&e(t);
